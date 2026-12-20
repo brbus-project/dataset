@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "Ao utilizar os dados, cite o projeto BRBus e indique a revisão consultada."
+type: dataset
+title: "BRBus: a construção de um dataset de monitoramento geoespacial dos ônibus de cidades brasileiras"
+authors:
+  - name: "Projeto BRBus"
+url: "https://github.com/brbus-project/dataset"

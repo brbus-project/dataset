@@ -38,3 +38,25 @@ Para evitar duplicidade de valores, cada cidade possui um prefixo específico qu
 | Brasília | BRA
 | Rio de Janeiro | RIO
 | São Paulo | SAO
+
+## Como citar
+
+Ao utilizar a coleta de junho de 2023, indique a revisão consultada para que outros pesquisadores possam reproduzir a análise. No GitHub, pressione `y` na página do arquivo para obter um link permanente. Os metadados de citação estão em [CITATION.cff](CITATION.cff).
+
+```bibtex
+@misc{brbus2023,
+  author       = {{Projeto BRBus}},
+  title        = {{BRBus}: a construção de um dataset de monitoramento geoespacial dos ônibus de cidades brasileiras},
+  year         = {2023},
+  howpublished = {Conjunto de dados, GitHub},
+  url          = {https://github.com/brbus-project/dataset}
+}
+```
+
+## Licença
+
+A [Creative Commons Atribuição 4.0 Internacional (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.pt-br) abrange a documentação original e os direitos que os autores do BRBus detêm sobre a seleção e a organização da base. Consulte o [texto integral da licença](LICENSE).
+
+Os dados de terceiros permanecem sujeitos aos direitos e termos aplicáveis de suas fontes, incluindo as instituições listadas no início deste documento. A licença do projeto não concede direitos sobre materiais de terceiros.
+
+Ao compartilhar o material licenciado, dê crédito ao Projeto BRBus, inclua links para o repositório e a licença, preserve os avisos de atribuição aplicáveis e indique eventuais alterações.
